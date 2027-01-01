@@ -4,9 +4,8 @@ This repository contains the generated static VitePress site published at <https
 
 ## Source of truth
 
-The editable documentation source is maintained in the main HelpmApp monorepo:
+The editable documentation source is maintained in the access-controlled HelpmApp engineering monorepo. Its repository URL and contributor instructions are not public.
 
-- Repository: <https://github.com/helpmapp/HelpmApp>
 - VitePress source: `apps/docs/src`
 - Build command: `pnpm docs:build` from the monorepo root
 - Generated output: `apps/docs/src/.vitepress/dist`
@@ -27,6 +26,4 @@ Do not hand-edit generated HTML as the source of a documentation change. Do not 
 
 - [Live Help Centre](https://helpmapp.github.io/)
 - [Main HelpmApp platform](https://helpmapp.org/)
-- [Main repository](https://github.com/helpmapp/HelpmApp)
-- [Contribution guide](https://github.com/helpmapp/HelpmApp/blob/master/CONTRIBUTING.md)
-- [Repository hygiene standard](https://github.com/helpmapp/HelpmApp/blob/master/docs/REPOSITORY-HYGIENE.md)
+- [Public Help Centre repository](https://github.com/helpmapp/helpmapp.github.io)
