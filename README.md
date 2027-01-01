@@ -17,7 +17,7 @@ The main repository includes this repository as a Git submodule at `apps/public-
 
 1. Update Markdown or VitePress configuration in the main repository's `apps/docs/src`.
 2. Run `pnpm docs:build` and review the generated output.
-3. Create a branch in this repository and replace generated files with the reviewed build output. Preserve `.git`, `.gitignore` and this README.
+3. Create a branch in this repository and replace generated files with the reviewed build output. Preserve `.git`, `.gitignore` and this README only. Do not retain manually curated legacy HTML archives in the public site; keep historical/internal material in the private source repository.
 4. Commit and push the generated site changes, then open a pull request.
 5. After merging, update the submodule pointer in the main repository to the exact merged commit.
 
